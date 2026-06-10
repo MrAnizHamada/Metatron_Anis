@@ -88,7 +88,8 @@
 
         <!-- plugin versions -->
         <!--<hive.version>2.3.2</hive.version>-->
-        <hive.version>1.2.1000.2.5.5.0-157</hive.version>
+        <!-- <hive.version>1.2.1000.2.5.5.0-157</hive.version> -->
+        <hive.version>1.2.1</hive.version>
 
         <!-- used in dataprep -->
         <hadoop.version>2.7.2</hadoop.version>

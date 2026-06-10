@@ -150,6 +150,11 @@
         </configuration>
         <dependencies>
           <dependency>
+            <groupId>org.apache.parquet</groupId>
+            <artifactId>parquet-hadoop</artifactId>
+            <version>1.8.1</version>
+          </dependency>
+          <dependency>
             <groupId>org.javassist</groupId>
             <artifactId>javassist</artifactId>
             <version>${javassist.version}</version>
@@ -1311,6 +1316,16 @@
       <groupId>com.github.seratch</groupId>
       <artifactId>jslack</artifactId>
       <version>1.7.2</version>
+    </dependency>
+    <dependency>
+      <groupId>org.apache.parquet</groupId>
+      <artifactId>parquet-hadoop</artifactId>
+      <version>1.10.1</version>
+    </dependency>
+    <dependency>
+      <groupId>org.apache.parquet</groupId>
+      <artifactId>parquet-column</artifactId>
+      <version>1.10.1</version>
     </dependency>
 
   </dependencies>
